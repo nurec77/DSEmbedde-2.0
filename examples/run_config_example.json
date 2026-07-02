@@ -1,0 +1,14 @@
+{
+  "mode": "flexible",
+  "label_set_mode": "extended",
+  "semantic_enabled": true,
+  "semantic_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "prompt_variant": "context_rich_prompt",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 500,
+  "heuristic_weight": 0.55,
+  "semantic_weight": 0.45,
+  "review_confidence_threshold": 0.6,
+  "ambiguity_margin": 0.15
+}

@@ -1,0 +1,4 @@
+variable_name,variable_label,description,value_labels
+age,Age in years,Respondent age,
+gender,Gender,Self-reported gender,f=Female|m=Male
+diagnosis,Diagnosis,Self-reported diagnosis,

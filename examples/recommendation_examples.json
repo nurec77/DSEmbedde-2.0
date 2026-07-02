@@ -1,0 +1,63 @@
+{
+  "low_risk_example": {
+    "input_context": {
+      "release_mode": "internal_research",
+      "dataset_sensitivity": "low",
+      "quasi_identifier_count": 1,
+      "quasi_identifier_types": ["demographic"],
+      "has_sensitive_variables": false,
+      "dataset_size": 5000,
+      "singleton_share": 0.01,
+      "rare_category_share": 0.05
+    },
+    "output": {
+      "suggested_k": 4,
+      "suggested_l": 1,
+      "risk_level": "low",
+      "reason": "Advisory recommendation based on release mode, sensitivity, quasi-identifier structure, dataset size, and uniqueness/rarity signals. larger dataset can support stricter k. Human validation required; no fixed k/l guarantees safety in all contexts.",
+      "confidence": 0.8,
+      "human_review_required": true
+    }
+  },
+  "medium_risk_example": {
+    "input_context": {
+      "release_mode": "restricted_share",
+      "dataset_sensitivity": "medium",
+      "quasi_identifier_count": 4,
+      "quasi_identifier_types": ["demographic", "geographic"],
+      "has_sensitive_variables": true,
+      "dataset_size": 2000,
+      "singleton_share": 0.12,
+      "rare_category_share": 0.2
+    },
+    "output": {
+      "suggested_k": 8,
+      "suggested_l": 3,
+      "risk_level": "medium",
+      "reason": "Advisory recommendation based on release mode, sensitivity, quasi-identifier structure, dataset size, and uniqueness/rarity signals. multiple quasi-identifiers present; geographic/temporal quasi-identifiers can be highly identifying; moderate singleton share detected. Human validation required; no fixed k/l guarantees safety in all contexts.",
+      "confidence": 0.8,
+      "human_review_required": true
+    }
+  },
+  "high_risk_example": {
+    "input_context": {
+      "release_mode": "public_release",
+      "dataset_sensitivity": "high",
+      "quasi_identifier_count": 8,
+      "quasi_identifier_types": ["geographic", "temporal", "demographic"],
+      "has_sensitive_variables": true,
+      "dataset_size": 350,
+      "singleton_share": 0.35,
+      "rare_category_share": 0.4
+    },
+    "output": {
+      "suggested_k": 16,
+      "suggested_l": 6,
+      "risk_level": "high",
+      "reason": "Advisory recommendation based on release mode, sensitivity, quasi-identifier structure, dataset size, and uniqueness/rarity signals. many quasi-identifiers increase linkage risk; geographic/temporal quasi-identifiers can be highly identifying; high singleton share indicates strong uniqueness risk; many rare categories increase re-identification risk; small dataset size can make robust anonymity harder; public release mode requires stricter privacy posture; high dataset sensitivity suggests stronger l-diversity. Human validation required; no fixed k/l guarantees safety in all contexts.",
+      "confidence": 0.8,
+      "human_review_required": true
+    }
+  }
+}
+

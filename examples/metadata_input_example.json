@@ -1,0 +1,74 @@
+{
+  "dataset_id": "survey_demo_001",
+  "dataset_description": "Survey on wellbeing and work conditions of adults in a Swiss city.",
+  "variables": [
+    {
+      "variable_name": "participant_id",
+      "variable_label": "Participant ID",
+      "variable_description": "Unique respondent identifier",
+      "value_labels": {
+        "1001": "1001",
+        "1002": "1002"
+      },
+      "dtype": "int64",
+      "n_total": 200,
+      "n_unique": 200,
+      "n_missing": 0,
+      "release_mode": "research_internal",
+      "legal_context": "swiss_fadp",
+      "country_context": "CH",
+      "reidentification_scenario": "linkage_with_external_register"
+    },
+    {
+      "variable_name": "age",
+      "variable_label": "Age in years",
+      "variable_description": "Exact age at survey date",
+      "value_labels": {
+        "34": "34",
+        "35": "35"
+      },
+      "dtype": "int64",
+      "n_total": 200,
+      "n_unique": 58,
+      "n_missing": 1,
+      "release_mode": "research_internal",
+      "legal_context": "swiss_fadp",
+      "country_context": "CH",
+      "reidentification_scenario": "linkage_with_public_demographics"
+    },
+    {
+      "variable_name": "diagnosis_text",
+      "variable_label": "Current diagnosis",
+      "variable_description": "Self-reported medical diagnosis",
+      "value_labels": {
+        "depression": "depression",
+        "diabetes": "diabetes"
+      },
+      "dtype": "object",
+      "n_total": 200,
+      "n_unique": 9,
+      "n_missing": 5,
+      "release_mode": "research_internal",
+      "legal_context": "swiss_fadp",
+      "country_context": "CH",
+      "reidentification_scenario": "attribute_disclosure_in_small_groups"
+    },
+    {
+      "variable_name": "satisfaction_q1",
+      "variable_label": "Satisfaction item 1",
+      "variable_description": "Likert scale answer",
+      "value_labels": {
+        "1": "strongly disagree",
+        "5": "strongly agree"
+      },
+      "dtype": "int64",
+      "n_total": 200,
+      "n_unique": 5,
+      "n_missing": 0,
+      "release_mode": "research_internal",
+      "legal_context": "swiss_fadp",
+      "country_context": "CH",
+      "reidentification_scenario": "low_risk_non_linkage"
+    }
+  ]
+}

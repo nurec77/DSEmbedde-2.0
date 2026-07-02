@@ -1,0 +1,41 @@
+[
+  {
+    "variable_name": "participant_id",
+    "predicted_class": "direct_identifier",
+    "confidence": 0.91,
+    "reason": "predicted as direct_identifier | heuristics: high uniqueness ratio",
+    "alternative_class": "quasi_identifier",
+    "needs_human_review": false,
+    "needs_more_context": false,
+    "missing_context_fields": [],
+    "ambiguous": false,
+    "review_priority": "low",
+    "mode": "single_label"
+  },
+  {
+    "variable_name": "age",
+    "predicted_class": "quasi_identifier",
+    "confidence": 0.79,
+    "reason": "predicted as quasi_identifier | heuristics: keyword and profile heuristics",
+    "alternative_class": null,
+    "needs_human_review": false,
+    "needs_more_context": false,
+    "missing_context_fields": [],
+    "ambiguous": false,
+    "review_priority": "low",
+    "mode": "single_label"
+  },
+  {
+    "variable_name": "diagnosis_text",
+    "predicted_class": "sensitive_variable",
+    "confidence": 0.87,
+    "reason": "predicted as sensitive_variable | heuristics: keyword and profile heuristics",
+    "alternative_class": null,
+    "needs_human_review": false,
+    "needs_more_context": false,
+    "missing_context_fields": [],
+    "ambiguous": false,
+    "review_priority": "low",
+    "mode": "single_label"
+  }
+]

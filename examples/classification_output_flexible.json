@@ -1,0 +1,33 @@
+[
+  {
+    "variable_name": "zip_code",
+    "predicted_class": "quasi_identifier",
+    "confidence": 0.61,
+    "reason": "predicted as quasi_identifier | heuristics: keyword and profile heuristics",
+    "alternative_class": "direct_identifier",
+    "needs_human_review": true,
+    "needs_more_context": true,
+    "missing_context_fields": [
+      "reidentification_scenario"
+    ],
+    "ambiguous": true,
+    "review_priority": "high",
+    "mode": "flexible"
+  },
+  {
+    "variable_name": "open_comment",
+    "predicted_class": "other",
+    "confidence": 0.52,
+    "reason": "predicted as other | heuristics: no strong identifier/QI/sensitive signals",
+    "alternative_class": "sensitive_variable",
+    "needs_human_review": true,
+    "needs_more_context": true,
+    "missing_context_fields": [
+      "variable_description",
+      "value_labels"
+    ],
+    "ambiguous": true,
+    "review_priority": "high",
+    "mode": "flexible"
+  }
+]
